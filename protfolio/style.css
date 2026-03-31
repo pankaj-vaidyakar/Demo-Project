@@ -1,0 +1,228 @@
+.Portfolio {
+  color: rgb(15, 122, 194);
+}
+nav {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  border-radius: 30px;
+  /* border: 2px solid; */
+  height: 80px;
+  position: sticky;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+#nav-link {
+  display: flex;
+  list-style: none;
+  gap: 50px;
+  font-size: 20px;
+  font-weight: bolder;
+}
+#nav-link a {
+  text-decoration: none;
+  color: black;
+}
+#nav-link a:hover {
+  background-color: aqua;
+ transition:0.5s;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+#home {
+  /* border: 2px solid ; */
+  text-align: center;
+}
+#home h2 {
+  font-weight: 900;
+  font-size: 3.6rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+#home p {
+  font-weight: bolder;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.name {
+  color: rgb(15, 122, 194);
+  letter-spacing: 0.1em;
+}
+header {
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  margin-top: 20px;
+  display: flex;
+  height: 500px;
+  border-radius: 30px;
+  align-items: center;
+  justify-content: space-around;
+}
+.image img {
+  /* border: 6px solid rgb(15, 122, 194); */
+  border-radius: 50%;
+  height: 350px;
+  width: 350px;
+  object-fit: cover;
+  animation: floatingImg  5s linear infinite;
+ 
+}
+/* @keyframes rotatingImage {
+  from{
+    transform: rotate(0deg);
+  } to {
+    transform: rotate(360deg);
+  }
+} */
+@keyframes imageBorder {
+  0% {
+    border: 1px solid rgb(15, 122, 194);
+    border-radius: 0%;
+  }
+  50% {
+    border: 3px solid rgb(255, 0, 0);
+    border-radius: 15%;
+  }
+  75% {
+    border: 4px solid rgb(15, 122, 194);
+    border-radius: 30%;
+  }
+  100% {
+    border: 6px solid rgb(15, 122, 194);
+    border-radius: 50%;
+  }
+}
+@keyframes floatingImg {
+  0% {
+    transform: translateY(-40px);
+  }
+  25% {
+    transform: translateX(80px);
+  }
+  50% {
+    transform: translateY(70px);
+  }
+  75% {
+    transform: translateX(40px);
+  }
+  100% {
+    transform: translateY(-40px);
+  }
+}
+
+#about {
+  margin: auto;
+  border-radius: 30px;
+  margin-top: 150px;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  width: 55%;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 15px;
+}
+#about h1 {
+  font-size: xx-large;
+}
+#about p {
+  font-size: 1.2em;
+}
+#skill {
+  margin: auto;
+
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  text-align: center;
+  margin-top: 200px;
+  width: 50%;
+  height: 100%;
+  padding: 50px;
+  border-radius: 30px;
+}
+#skill h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: xx-large;
+}
+#skill span {
+  font-family: Arial, Helvetica, sans-serif;
+
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+  padding: 10px 20px;
+  gap: 50px;
+  border-radius: 20px;
+}
+#skill span:hover {
+  background-color: aqua;
+   font-size: 20px;
+  transition: 0.1s;
+}
+#project {
+  margin: auto;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  margin-top: 150px;
+  width: 50%;
+  text-align: center;
+  padding: 30px;
+  border-radius: 30px;
+}
+#project ol {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 50px;
+}
+#project ol a {
+  text-decoration: none;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: black;
+}
+#project ol a:hover {
+  background-color: aqua;
+   font-size: 20px;
+  transition: 0.1s;
+}
+
+#contact {
+   box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  text-align: center;
+  width: 50%;
+  margin: auto;
+  padding: 30px;
+  border-radius: 30px;
+  margin-top: 150px;
+}
+#contact h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2.5rem;
+}
+#contact h3 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+#contact ol {
+  justify-content: center;
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+#contact ol a {
+  text-decoration: none;
+  border: 1px solid;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: black;
+  font-family: serif;
+}
+#contact ol a:hover {
+  background-color: aqua;
+  font-size: 20px; 
+   transition: 0.1s;
+  
+}
